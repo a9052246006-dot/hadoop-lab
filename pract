@@ -1,0 +1,896 @@
+Selecting previously unselected package openjdk-11-jdk-headless:amd64.
+Preparing to unpack .../82-openjdk-11-jdk-headless_11.0.33.1+1-1ubuntu1~24.04.1_amd64.deb ...
+Unpacking openjdk-11-jdk-headless:amd64 (11.0.33.1+1-1ubuntu1~24.04.1) ...
+Selecting previously unselected package openjdk-11-jdk:amd64.
+Preparing to unpack .../83-openjdk-11-jdk_11.0.33.1+1-1ubuntu1~24.04.1_amd64.deb ...
+Unpacking openjdk-11-jdk:amd64 (11.0.33.1+1-1ubuntu1~24.04.1) ...
+Setting up libxcb-dri3-0:amd64 (1.15-1ubuntu2) ...
+Setting up liblcms2-2:amd64 (2.14-2ubuntu0.1) ...
+Setting up libx11-xcb1:amd64 (2:1.8.7-1ubuntu0.1) ...
+Setting up libice6:amd64 (2:1.0.10-1build3) ...
+Setting up libpciaccess0:amd64 (0.17-3ubuntu0.24.04.3) ...
+Setting up session-migration (0.3.9build1) ...
+Created symlink /etc/systemd/user/graphical-session-pre.target.wants/session-migration.service → /usr/lib/systemd/user/session-migration.service.
+Setting up libxcb-xfixes0:amd64 (1.15-1ubuntu2) ...
+Setting up libxpm4:amd64 (1:3.5.17-1ubuntu0.24.04.2) ...
+Setting up libxi6:amd64 (2:1.8.1-1ubuntu0.2) ...
+Setting up java-common (0.75+exp1) ...
+Setting up libice-dev:amd64 (2:1.0.10-1build3) ...
+Setting up libglvnd0:amd64 (1.7.0-1build1) ...
+Setting up libxtst6:amd64 (2:1.2.3-1.1ubuntu0.1) ...
+Setting up libxcb-glx0:amd64 (1.15-1ubuntu2) ...
+Setting up libxcb-shape0:amd64 (1.15-1ubuntu2) ...
+Setting up libsensors-config (1:3.6.0-9build1) ...
+Setting up libxxf86dga1:amd64 (2:1.1.5-1build1) ...
+Setting up libxxf86vm1:amd64 (1:1.1.4-1build4) ...
+Setting up libxcb-present0:amd64 (1.15-1ubuntu2) ...
+Setting up libdconf1:amd64 (0.40.0-4ubuntu0.1) ...
+Setting up libasound2-data (1.2.11-1ubuntu0.6) ...
+Setting up ca-certificates (20261130ubuntu0.24.04.1) ...
+Updating certificates in /etc/ssl/certs...
+rehash: warning: skipping ca-certificates.crt,it does not contain exactly one certificate or CRL
+0 added, 8 removed; done.
+Running hooks in /etc/ca-certificates/update.d...
+done.
+Setting up libasound2t64:amd64 (1.2.11-1ubuntu0.6) ...
+Setting up libxcb-sync1:amd64 (1.15-1ubuntu2) ...
+Setting up libavahi-common-data:amd64 (0.8-13ubuntu6.3) ...
+Setting up libdbus-1-3:amd64 (1.14.10-4ubuntu4.2) ...
+Setting up libxinerama1:amd64 (2:1.1.4-3build1) ...
+Setting up libxv1:amd64 (2:1.0.11-1.1build1) ...
+Setting up libxrandr2:amd64 (2:1.5.2-2build1) ...
+Setting up libllvm20:amd64 (1:20.1.2-0ubuntu1~24.04.3) ...
+Setting up libpcsclite1:amd64 (2.0.3-1build1) ...
+Setting up libsensors5:amd64 (1:3.6.0-9build1) ...
+Setting up libvulkan1:amd64 (1.3.275.0-1build1) ...
+Setting up fonts-dejavu-extra (2.37-8) ...
+Setting up alsa-topology-conf (1.2.5.1-2) ...
+Setting up libxshmfence1:amd64 (1.3-1build5) ...
+Setting up at-spi2-common (2.52.0-1build1) ...
+Setting up libxcb-randr0:amd64 (1.15-1ubuntu2) ...
+Setting up dbus-session-bus-common (1.14.10-4ubuntu4.2) ...
+Setting up libxkbfile1:amd64 (1:1.1.0-1build4) ...
+Setting up ca-certificates-java (20240118ubuntu0.24.04.2) ...
+No JRE found. Skipping Java certificates setup.
+Setting up dbus-system-bus-common (1.14.10-4ubuntu4.2) ...
+Setting up libdrm-common (2.4.125-1ubuntu0.1~24.04.2) ...
+Setting up libxcomposite1:amd64 (1:0.4.5-1build3) ...
+Setting up libsm6:amd64 (2:1.2.3-1build3) ...
+Setting up libxmuu1:amd64 (2:1.1.3-3build2) ...
+Setting up dbus-bin (1.14.10-4ubuntu4.2) ...
+Setting up libwayland-client0:amd64 (1.22.0-2.1build1) ...
+Setting up libatk1.0-0t64:amd64 (2.52.0-1build1) ...
+Setting up alsa-ucm-conf (1.2.10-1ubuntu5.16) ...
+Setting up libsm-dev:amd64 (2:1.2.3-1build3) ...
+Setting up openjdk-11-jre-headless:amd64 (11.0.33.1+1-1ubuntu1~24.04.1) ...
+update-alternatives: using /usr/lib/jvm/java-11-openjdk-amd64/bin/java to provide /usr/bin/java (java) in auto mode
+update-alternatives: using /usr/lib/jvm/java-11-openjdk-amd64/bin/jjs to provide /usr/bin/jjs (jjs) in auto mode
+update-alternatives: using /usr/lib/jvm/java-11-openjdk-amd64/bin/keytool to provide /usr/bin/keytool (keytool) in auto mode
+update-alternatives: using /usr/lib/jvm/java-11-openjdk-amd64/bin/rmid to provide /usr/bin/rmid (rmid) in auto mode
+update-alternatives: using /usr/lib/jvm/java-11-openjdk-amd64/bin/rmiregistry to provide /usr/bin/rmiregistry (rmiregistry) in auto mode
+update-alternatives: using /usr/lib/jvm/java-11-openjdk-amd64/bin/pack200 to provide /usr/bin/pack200 (pack200) in auto mode
+update-alternatives: using /usr/lib/jvm/java-11-openjdk-amd64/bin/unpack200 to provide /usr/bin/unpack200 (unpack200) in auto mode
+update-alternatives: using /usr/lib/jvm/java-11-openjdk-amd64/lib/jexec to provide /usr/bin/jexec (jexec) in auto mode
+Setting up libavahi-common3:amd64 (0.8-13ubuntu6.3) ...
+Setting up dbus-daemon (1.14.10-4ubuntu4.2) ...
+Setting up dbus-user-session (1.14.10-4ubuntu4.2) ...
+Setting up libatspi2.0-0t64:amd64 (2.52.0-1build1) ...
+Setting up dbus (1.14.10-4ubuntu4.2) ...
+Setting up libxt6t64:amd64 (1:1.2.1-1.2build1) ...
+Setting up libdrm2:amd64 (2.4.125-1ubuntu0.1~24.04.2) ...
+Setting up libavahi-client3:amd64 (0.8-13ubuntu6.3) ...
+Setting up libdrm-amdgpu1:amd64 (2.4.125-1ubuntu0.1~24.04.2) ...
+Setting up libatk-bridge2.0-0t64:amd64 (2.52.0-1build1) ...
+Setting up mesa-vulkan-drivers:amd64 (25.2.8-0ubuntu0.24.04.5) ...
+Setting up libxmu6:amd64 (2:1.1.3-3build2) ...
+Setting up libdrm-intel1:amd64 (2.4.125-1ubuntu0.1~24.04.2) ...
+Setting up dconf-service (0.40.0-4ubuntu0.1) ...
+Setting up libxaw7:amd64 (2:1.0.14-1build2) ...
+Setting up libxt-dev:amd64 (1:1.2.1-1.2build1) ...
+Setting up libcups2t64:amd64 (2.4.7-1.2ubuntu7.17) ...
+Setting up mesa-libgallium:amd64 (25.2.8-0ubuntu0.24.04.5) ...
+Setting up dconf-gsettings-backend:amd64 (0.40.0-4ubuntu0.1) ...
+Setting up libgbm1:amd64 (25.2.8-0ubuntu0.24.04.5) ...
+Setting up libgl1-mesa-dri:amd64 (25.2.8-0ubuntu0.24.04.5) ...
+Setting up gsettings-desktop-schemas (46.1-0ubuntu1) ...
+Setting up libglx-mesa0:amd64 (25.2.8-0ubuntu0.24.04.5) ...
+Setting up libglx0:amd64 (1.7.0-1build1) ...
+Setting up libgl1:amd64 (1.7.0-1build1) ...
+Setting up x11-utils (7.7+6build2) ...
+Setting up libatk-wrapper-java (0.40.0-3build2) ...
+Setting up libatk-wrapper-java-jni:amd64 (0.40.0-3build2) ...
+Processing triggers for mailcap (3.70+nmu1ubuntu1.24.04.1) ...
+Processing triggers for fontconfig (2.15.0-1.1ubuntu2) ...
+Processing triggers for libc-bin (2.39-0ubuntu8.9) ...
+Processing triggers for man-db (2.12.0-4build2) ...
+Processing triggers for libglib2.0-0t64:amd64 (2.80.0-6ubuntu3.10) ...
+Setting up at-spi2-core (2.52.0-1build1) ...
+Processing triggers for ca-certificates-java (20240118ubuntu0.24.04.2) ...
+Adding debian:ACCVRAIZ1.pem
+Adding debian:AC_RAIZ_FNMT-RCM.pem
+Adding debian:AC_RAIZ_FNMT-RCM_SERVIDORES_SEGUROS.pem
+Adding debian:ANF_Secure_Server_Root_CA.pem
+Adding debian:Actalis_Authentication_Root_CA.pem
+Adding debian:Amazon_Root_CA_1.pem
+Adding debian:Amazon_Root_CA_2.pem
+Adding debian:Amazon_Root_CA_3.pem
+Adding debian:Amazon_Root_CA_4.pem
+Adding debian:Atos_TrustedRoot_Root_CA_ECC_TLS_2021.pem
+Adding debian:Atos_TrustedRoot_Root_CA_RSA_TLS_2021.pem
+Adding debian:Autoridad_de_Certificacion_Firmaprofesional_CIF_A62634068.pem
+Adding debian:BJCA_Global_Root_CA1.pem
+Adding debian:BJCA_Global_Root_CA2.pem
+Adding debian:CA_Disig_Root_R2.pem
+Adding debian:CFCA_EV_ROOT.pem
+Adding debian:COMODO_ECC_Certification_Authority.pem
+Adding debian:COMODO_RSA_Certification_Authority.pem
+Adding debian:Certainly_Root_E1.pem
+Adding debian:Certainly_Root_R1.pem
+Adding debian:Certum_EC-384_CA.pem
+Adding debian:Certum_Trusted_Network_CA.pem
+Adding debian:Certum_Trusted_Network_CA_2.pem
+Adding debian:Certum_Trusted_Root_CA.pem
+Adding debian:D-TRUST_BR_Root_CA_1_2020.pem
+Adding debian:D-TRUST_BR_Root_CA_2_2023.pem
+Adding debian:D-TRUST_EV_Root_CA_1_2020.pem
+Adding debian:D-TRUST_EV_Root_CA_2_2023.pem
+Adding debian:D-TRUST_Root_Class_3_CA_2_2009.pem
+Adding debian:D-TRUST_Root_Class_3_CA_2_EV_2009.pem
+Adding debian:DigiCert_Assured_ID_Root_G2.pem
+Adding debian:DigiCert_Assured_ID_Root_G3.pem
+Adding debian:DigiCert_Global_Root_G2.pem
+Adding debian:DigiCert_Global_Root_G3.pem
+Adding debian:DigiCert_TLS_ECC_P384_Root_G5.pem
+Adding debian:DigiCert_TLS_RSA4096_Root_G5.pem
+Adding debian:DigiCert_Trusted_Root_G4.pem
+Adding debian:GDCA_TrustAUTH_R5_ROOT.pem
+Adding debian:GTS_Root_R1.pem
+Adding debian:GTS_Root_R3.pem
+Adding debian:GTS_Root_R4.pem
+Adding debian:GlobalSign_ECC_Root_CA_-_R4.pem
+Adding debian:GlobalSign_ECC_Root_CA_-_R5.pem
+Adding debian:GlobalSign_Root_CA_-_R3.pem
+Adding debian:GlobalSign_Root_CA_-_R6.pem
+Adding debian:GlobalSign_Root_E46.pem
+Adding debian:GlobalSign_Root_R46.pem
+Adding debian:Go_Daddy_Root_Certificate_Authority_-_G2.pem
+Adding debian:HARICA_TLS_ECC_Root_CA_2021.pem
+Adding debian:HARICA_TLS_RSA_Root_CA_2021.pem
+Adding debian:Hellenic_Academic_and_Research_Institutions_ECC_RootCA_2015.pem
+Adding debian:Hellenic_Academic_and_Research_Institutions_RootCA_2015.pem
+Adding debian:HiPKI_Root_CA_-_G1.pem
+Adding debian:Hongkong_Post_Root_CA_3.pem
+Adding debian:ISRG_Root_X1.pem
+Adding debian:ISRG_Root_X2.pem
+Adding debian:IdenTrust_Commercial_Root_CA_1.pem
+Adding debian:IdenTrust_Public_Sector_Root_CA_1.pem
+Adding debian:Izenpe.com.pem
+Adding debian:Microsec_e-Szigno_Root_CA_2009.pem
+Adding debian:Microsoft_ECC_Root_Certificate_Authority_2017.pem
+Adding debian:Microsoft_RSA_Root_Certificate_Authority_2017.pem
+Adding debian:NAVER_Global_Root_Certification_Authority.pem
+Adding debian:NetLock_Arany_=Class_Gold=_Főtanúsítvány.pem
+Adding debian:OISTE_Server_Root_ECC_G1.pem
+Adding debian:OISTE_Server_Root_RSA_G1.pem
+Adding debian:OISTE_WISeKey_Global_Root_GB_CA.pem
+Adding debian:OISTE_WISeKey_Global_Root_GC_CA.pem
+Adding debian:QuoVadis_Root_CA_2_G3.pem
+Adding debian:SECOM_TLS_ECC_Root_CA_2024.pem
+Adding debian:SECOM_TLS_RSA_Root_CA_2024.pem
+Adding debian:SSL.com_EV_Root_Certification_Authority_ECC.pem
+Adding debian:SSL.com_EV_Root_Certification_Authority_RSA_R2.pem
+Adding debian:SSL.com_Root_Certification_Authority_ECC.pem
+Adding debian:SSL.com_Root_Certification_Authority_RSA.pem
+Adding debian:SSL.com_TLS_ECC_Root_CA_2022.pem
+Adding debian:SSL.com_TLS_RSA_Root_CA_2022.pem
+Adding debian:SZAFIR_ROOT_CA2.pem
+Adding debian:Sectigo_Public_Server_Authentication_Root_E46.pem
+Adding debian:Sectigo_Public_Server_Authentication_Root_R46.pem
+Adding debian:SecureSign_Root_CA14.pem
+Adding debian:SecureSign_Root_CA15.pem
+Adding debian:Security_Communication_ECC_RootCA1.pem
+Adding debian:Security_Communication_RootCA2.pem
+Adding debian:Starfield_Root_Certificate_Authority_-_G2.pem
+Adding debian:Starfield_Services_Root_Certificate_Authority_-_G2.pem
+Adding debian:SwissSign_RSA_TLS_Root_CA_2022_-_1.pem
+Adding debian:T-TeleSec_GlobalRoot_Class_2.pem
+Adding debian:T-TeleSec_GlobalRoot_Class_3.pem
+Adding debian:TUBITAK_Kamu_SM_SSL_Kok_Sertifikasi_-_Surum_1.pem
+Adding debian:TWCA_CYBER_Root_CA.pem
+Adding debian:TWCA_Global_Root_CA.pem
+Adding debian:TWCA_Root_Certification_Authority.pem
+Adding debian:Telekom_Security_TLS_ECC_Root_2020.pem
+Adding debian:Telekom_Security_TLS_RSA_Root_2023.pem
+Adding debian:Telia_EC_TLS_Root_CA_v3.pem
+Adding debian:Telia_RSA_TLS_Root_CA_v3.pem
+Adding debian:Telia_Root_CA_v2.pem
+Adding debian:TrustAsia_Global_Root_CA_G3.pem
+Adding debian:TrustAsia_Global_Root_CA_G4.pem
+Adding debian:TrustAsia_TLS_ECC_Root_CA.pem
+Adding debian:TrustAsia_TLS_RSA_Root_CA.pem
+Adding debian:TunTrust_Root_CA.pem
+Adding debian:UCA_Extended_Validation_Root.pem
+Adding debian:UCA_Global_G2_Root.pem
+Adding debian:USERTrust_ECC_Certification_Authority.pem
+Adding debian:USERTrust_RSA_Certification_Authority.pem
+Adding debian:certSIGN_Root_CA_G2.pem
+Adding debian:e-Szigno_Root_CA_2017.pem
+Adding debian:e-Szigno_TLS_Root_CA_2023.pem
+Adding debian:vTrus_ECC_Root_CA.pem
+Adding debian:vTrus_Root_CA.pem
+done.
+Setting up openjdk-11-jre:amd64 (11.0.33.1+1-1ubuntu1~24.04.1) ...
+Setting up openjdk-11-jdk-headless:amd64 (11.0.33.1+1-1ubuntu1~24.04.1) ...
+update-alternatives: using /usr/lib/jvm/java-11-openjdk-amd64/bin/jar to provide /usr/bin/jar (jar) in auto mode
+update-alternatives: using /usr/lib/jvm/java-11-openjdk-amd64/bin/jarsigner to provide /usr/bin/jarsigner (jarsigner) in auto mode
+update-alternatives: using /usr/lib/jvm/java-11-openjdk-amd64/bin/javac to provide /usr/bin/javac (javac) in auto mode
+update-alternatives: using /usr/lib/jvm/java-11-openjdk-amd64/bin/javadoc to provide /usr/bin/javadoc (javadoc) in auto mode
+update-alternatives: using /usr/lib/jvm/java-11-openjdk-amd64/bin/javap to provide /usr/bin/javap (javap) in auto mode
+update-alternatives: using /usr/lib/jvm/java-11-openjdk-amd64/bin/jcmd to provide /usr/bin/jcmd (jcmd) in auto mode
+update-alternatives: using /usr/lib/jvm/java-11-openjdk-amd64/bin/jdb to provide /usr/bin/jdb (jdb) in auto mode
+update-alternatives: using /usr/lib/jvm/java-11-openjdk-amd64/bin/jdeprscan to provide /usr/bin/jdeprscan (jdeprscan) in auto mode
+update-alternatives: using /usr/lib/jvm/java-11-openjdk-amd64/bin/jdeps to provide /usr/bin/jdeps (jdeps) in auto mode
+update-alternatives: using /usr/lib/jvm/java-11-openjdk-amd64/bin/jfr to provide /usr/bin/jfr (jfr) in auto mode
+update-alternatives: using /usr/lib/jvm/java-11-openjdk-amd64/bin/jimage to provide /usr/bin/jimage (jimage) in auto mode
+update-alternatives: using /usr/lib/jvm/java-11-openjdk-amd64/bin/jinfo to provide /usr/bin/jinfo (jinfo) in auto mode
+update-alternatives: using /usr/lib/jvm/java-11-openjdk-amd64/bin/jlink to provide /usr/bin/jlink (jlink) in auto mode
+update-alternatives: using /usr/lib/jvm/java-11-openjdk-amd64/bin/jmap to provide /usr/bin/jmap (jmap) in auto mode
+update-alternatives: using /usr/lib/jvm/java-11-openjdk-amd64/bin/jmod to provide /usr/bin/jmod (jmod) in auto mode
+update-alternatives: using /usr/lib/jvm/java-11-openjdk-amd64/bin/jps to provide /usr/bin/jps (jps) in auto mode
+update-alternatives: using /usr/lib/jvm/java-11-openjdk-amd64/bin/jrunscript to provide /usr/bin/jrunscript (jrunscript) in auto mode
+update-alternatives: using /usr/lib/jvm/java-11-openjdk-amd64/bin/jshell to provide /usr/bin/jshell (jshell) in auto mode
+update-alternatives: using /usr/lib/jvm/java-11-openjdk-amd64/bin/jstack to provide /usr/bin/jstack (jstack) in auto mode
+update-alternatives: using /usr/lib/jvm/java-11-openjdk-amd64/bin/jstat to provide /usr/bin/jstat (jstat) in auto mode
+update-alternatives: using /usr/lib/jvm/java-11-openjdk-amd64/bin/jstatd to provide /usr/bin/jstatd (jstatd) in auto mode
+update-alternatives: using /usr/lib/jvm/java-11-openjdk-amd64/bin/rmic to provide /usr/bin/rmic (rmic) in auto mode
+update-alternatives: using /usr/lib/jvm/java-11-openjdk-amd64/bin/serialver to provide /usr/bin/serialver (serialver) in auto mode
+update-alternatives: using /usr/lib/jvm/java-11-openjdk-amd64/bin/jaotc to provide /usr/bin/jaotc (jaotc) in auto mode
+update-alternatives: using /usr/lib/jvm/java-11-openjdk-amd64/bin/jhsdb to provide /usr/bin/jhsdb (jhsdb) in auto mode
+Setting up openjdk-11-jdk:amd64 (11.0.33.1+1-1ubuntu1~24.04.1) ...
+update-alternatives: using /usr/lib/jvm/java-11-openjdk-amd64/bin/jconsole to provide /usr/bin/jconsole (jconsole) in auto mode
+@a9052246006-dot ➜ /workspaces/hadoop-lab (main) $ ls -d /usr/lib/jvm/java-11-openjdk-*
+/usr/lib/jvm/java-11-openjdk-amd64
+@a9052246006-dot ➜ /workspaces/hadoop-lab (main) $ sudo apt install openssh-server -y
+sudo service ssh start
+Reading package lists... Done
+Building dependency tree... Done
+Reading state information... Done
+openssh-server is already the newest version (1:9.6p1-3ubuntu13.20).
+0 upgraded, 0 newly installed, 0 to remove and 167 not upgraded.
+ * Starting OpenBSD Secure Shell server sshd                                                             [ OK ] 
+@a9052246006-dot ➜ /workspaces/hadoop-lab (main) $ ssh-keygen -t rsa -P "" -f ~/.ssh/id_rsa
+cat ~/.ssh/id_rsa.pub >> ~/.ssh/authorized_keys
+chmod 0600 ~/.ssh/authorized_keys
+ssh -o StrictHostKeyChecking=no localhost "echo SSH is working!"
+Generating public/private rsa key pair.
+Created directory '/home/codespace/.ssh'.
+Your identification has been saved in /home/codespace/.ssh/id_rsa
+Your public key has been saved in /home/codespace/.ssh/id_rsa.pub
+The key fingerprint is:
+SHA256:1dNm4SFLaw6wu+0/U6weQZ8I1NouxguSvbRGzJ9cYEE codespace@codespaces-8fbb40
+The key's randomart image is:
++---[RSA 3072]----+
+|        ..E.o o  |
+|         +.o.* o |
+|        . ++B =  |
+|         o+*.* . |
+|       =So o+.o  |
+|      o Bo+ o.o  |
+|       +.B.=.o   |
+|        +.= +.   |
+|       .  .ooo   |
++----[SHA256]-----+
+ssh: connect to host localhost port 22: Connection refused
+@a9052246006-dot ➜ /workspaces/hadoop-lab (main) $ sudo mkdir -p /run/sshd
+sudo ssh-keygen -A
+sudo /usr/sbin/sshd -p 22 -o PidFile=/run/sshd-hadoop.pid
+@a9052246006-dot ➜ /workspaces/hadoop-lab (main) $ chmod 700 ~/.ssh
+cat ~/.ssh/id_rsa.pub > ~/.ssh/authorized_keys
+chmod 600 ~/.ssh/authorized_keys
+@a9052246006-dot ➜ /workspaces/hadoop-lab (main) $ ssh -o StrictHostKeyChecking=no localhost "echo SSH is working!"ssh -o StrictHostKeyChecking=no localhost "echo SSH is working!
+> ^C
+@a9052246006-dot ➜ /workspaces/hadoop-lab (main) $ ssh -o StrictHostKeyChecking=no localhost "echo SSH is working!"
+Warning: Permanently added 'localhost' (ED25519) to the list of known hosts.
+SSH is working!
+@a9052246006-dot ➜ /workspaces/hadoop-lab (main) $ cd ~
+wget https://downloads.apache.org/hadoop/common/hadoop-3.3.6/hadoop-3.3.6.tar.gz
+tar -xzf hadoop-3.3.6.tar.gz
+mv hadoop-3.3.6 hadoop
+rm hadoop-3.3.6.tar.gz
+--2026-12-17 09:36:10--  https://downloads.apache.org/hadoop/common/hadoop-3.3.6/hadoop-3.3.6.tar.gz
+Resolving downloads.apache.org (downloads.apache.org)... 88.99.208.237, 95.216.224.44, 2a01:4f9:2b:1cc2::2, ...
+Connecting to downloads.apache.org (downloads.apache.org)|88.99.208.237|:443... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 730107476 (696M) [application/x-gzip]
+Saving to: ‘hadoop-3.3.6.tar.gz’
+
+hadoop-3.3.6.tar.gz                                               100%[==========================================================================================================================================================>] 696.28M  4.88MB/s    in 2m 16s  
+
+2026-12-17 09:38:26 (5.14 MB/s) - ‘hadoop-3.3.6.tar.gz’ saved [730107476/730107476]
+
+@a9052246006-dot ➜ ~ $ cat << 'EOF' >> ~/.bashrc
+export HADOOP_HOME=~/hadoop
+export JAVA_HOME=/usr/lib/jvm/java-11-openjdk-amd64
+export PATH=$JAVA_HOME/bin:$PATH:$HADOOP_HOME/bin:$HADOOP_HOME/sbin
+EOF
+
+source ~/.bashrc
+echo 'export JAVA_HOME=/usr/lib/jvm/java-11-openjdk-amd64' >> $HADOOP_HOME/etc/hadoop/hadoop-env.sh
+@a9052246006-dot ➜ ~ $ cd $HADOOP_HOME/etc/hadoop
+
+cat << 'EOF' > core-site.xml
+<configuration>
+  <property>
+    <name>fs.defaultFS</name>
+    <value>hdfs://localhost:9000</value>
+  </property>
+</configuration>
+EOF
+
+cat << 'EOF' > hdfs-site.xml
+<configuration>
+  <property>
+    <name>dfs.replication</name>
+    <value>1</value>
+  </property>
+</configuration>
+EOF
+
+cat << 'EOF' > mapred-site.xml
+<configuration>
+  <property>
+    <name>mapreduce.framework.name</name>
+    <value>yarn</value>
+  </property>
+</configuration>
+EOF
+
+cat << 'EOF' > yarn-site.xml
+<configuration>
+  <property>
+    <name>yarn.nodemanager.aux-services</name>
+    <value>mapreduce_shuffle</value>
+  </property>
+</configuration>
+EOF
+@a9052246006-dot ➜ ~/hadoop/etc/hadoop $ hdfs namenode -format
+WARNING: /home/codespace/hadoop/logs does not exist. Creating.
+2026-12-17 09:40:08,588 INFO namenode.NameNode: STARTUP_MSG: 
+/************************************************************
+STARTUP_MSG: Starting NameNode
+STARTUP_MSG:   host = codespaces-8fbb40/127.0.0.1
+STARTUP_MSG:   args = [-format]
+STARTUP_MSG:   version = 3.3.6
+STARTUP_MSG:   classpath = /home/codespace/hadoop/etc/hadoop:/home/codespace/hadoop/share/hadoop/common/lib/jsr311-api-1.1.1.jar:/home/codespace/hadoop/share/hadoop/common/lib/commons-math3-3.1.1.jar:/home/codespace/hadoop/share/hadoop/common/lib/kerby-config-1.0.1.jar:/home/codespace/hadoop/share/hadoop/common/lib/netty-transport-classes-epoll-4.1.89.Final.jar:/home/codespace/hadoop/share/hadoop/common/lib/commons-logging-1.1.3.jar:/home/codespace/hadoop/share/hadoop/common/lib/token-provider-1.0.1.jar:/home/codespace/hadoop/share/hadoop/common/lib/jetty-xml-9.4.51.v20230217.jar:/home/codespace/hadoop/share/hadoop/common/lib/metrics-core-3.2.4.jar:/home/codespace/hadoop/share/hadoop/common/lib/guava-27.0-jre.jar:/home/codespace/hadoop/share/hadoop/common/lib/hadoop-shaded-guava-1.1.1.jar:/home/codespace/hadoop/share/hadoop/common/lib/netty-handler-4.1.89.Final.jar:/home/codespace/hadoop/share/hadoop/common/lib/paranamer-2.3.jar:/home/codespace/hadoop/share/hadoop/common/lib/jul-to-slf4j-1.7.36.jar:/home/codespace/hadoop/share/hadoop/common/lib/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar:/home/codespace/hadoop/share/hadoop/common/lib/httpcore-4.4.13.jar:/home/codespace/hadoop/share/hadoop/common/lib/failureaccess-1.0.jar:/home/codespace/hadoop/share/hadoop/common/lib/commons-cli-1.2.jar:/home/codespace/hadoop/share/hadoop/common/lib/jackson-databind-2.12.7.1.jar:/home/codespace/hadoop/share/hadoop/common/lib/slf4j-reload4j-1.7.36.jar:/home/codespace/hadoop/share/hadoop/common/lib/jetty-util-9.4.51.v20230217.jar:/home/codespace/hadoop/share/hadoop/common/lib/kerb-client-1.0.1.jar:/home/codespace/hadoop/share/hadoop/common/lib/netty-codec-mqtt-4.1.89.Final.jar:/home/codespace/hadoop/share/hadoop/common/lib/netty-transport-classes-kqueue-4.1.89.Final.jar:/home/codespace/hadoop/share/hadoop/common/lib/avro-1.7.7.jar:/home/codespace/hadoop/share/hadoop/common/lib/stax2-api-4.2.1.jar:/home/codespace/hadoop/share/hadoop/common/lib/jettison-1.5.4.jar:/home/codespace/hadoop/share/hadoop/common/lib/jetty-io-9.4.51.v20230217.jar:/home/codespace/hadoop/share/hadoop/common/lib/commons-configuration2-2.8.0.jar:/home/codespace/hadoop/share/hadoop/common/lib/woodstox-core-5.4.0.jar:/home/codespace/hadoop/share/hadoop/common/lib/jetty-webapp-9.4.51.v20230217.jar:/home/codespace/hadoop/share/hadoop/common/lib/netty-transport-udt-4.1.89.Final.jar:/home/codespace/hadoop/share/hadoop/common/lib/hadoop-auth-3.3.6.jar:/home/codespace/hadoop/share/hadoop/common/lib/jackson-annotations-2.12.7.jar:/home/codespace/hadoop/share/hadoop/common/lib/kerb-common-1.0.1.jar:/home/codespace/hadoop/share/hadoop/common/lib/jersey-json-1.20.jar:/home/codespace/hadoop/share/hadoop/common/lib/netty-codec-stomp-4.1.89.Final.jar:/home/codespace/hadoop/share/hadoop/common/lib/kerb-util-1.0.1.jar:/home/codespace/hadoop/share/hadoop/common/lib/jetty-security-9.4.51.v20230217.jar:/home/codespace/hadoop/share/hadoop/common/lib/jsp-api-2.1.jar:/home/codespace/hadoop/share/hadoop/common/lib/jaxb-impl-2.2.3-1.jar:/home/codespace/hadoop/share/hadoop/common/lib/hadoop-shaded-protobuf_3_7-1.1.1.jar:/home/codespace/hadoop/share/hadoop/common/lib/netty-resolver-dns-native-macos-4.1.89.Final-osx-x86_64.jar:/home/codespace/hadoop/share/hadoop/common/lib/re2j-1.1.jar:/home/codespace/hadoop/share/hadoop/common/lib/jcip-annotations-1.0-1.jar:/home/codespace/hadoop/share/hadoop/common/lib/zookeeper-jute-3.6.3.jar:/home/codespace/hadoop/share/hadoop/common/lib/netty-transport-native-unix-common-4.1.89.Final.jar:/home/codespace/hadoop/share/hadoop/common/lib/jsch-0.1.55.jar:/home/codespace/hadoop/share/hadoop/common/lib/netty-resolver-dns-classes-macos-4.1.89.Final.jar:/home/codespace/hadoop/share/hadoop/common/lib/jersey-core-1.19.4.jar:/home/codespace/hadoop/share/hadoop/common/lib/curator-client-5.2.0.jar:/home/codespace/hadoop/share/hadoop/common/lib/netty-common-4.1.89.Final.jar:/home/codespace/hadoop/share/hadoop/common/lib/jakarta.activation-api-1.2.1.jar:/home/codespace/hadoop/share/hadoop/common/lib/netty-codec-dns-4.1.89.Final.jar:/home/codespace/hadoop/share/hadoop/common/lib/nimbus-jose-jwt-9.8.1.jar:/home/codespace/hadoop/share/hadoop/common/lib/netty-codec-smtp-4.1.89.Final.jar:/home/codespace/hadoop/share/hadoop/common/lib/animal-sniffer-annotations-1.17.jar:/home/codespace/hadoop/share/hadoop/common/lib/jersey-servlet-1.19.4.jar:/home/codespace/hadoop/share/hadoop/common/lib/netty-codec-redis-4.1.89.Final.jar:/home/codespace/hadoop/share/hadoop/common/lib/gson-2.9.0.jar:/home/codespace/hadoop/share/hadoop/common/lib/snappy-java-1.1.8.2.jar:/home/codespace/hadoop/share/hadoop/common/lib/commons-codec-1.15.jar:/home/codespace/hadoop/share/hadoop/common/lib/zookeeper-3.6.3.jar:/home/codespace/hadoop/share/hadoop/common/lib/netty-codec-haproxy-4.1.89.Final.jar:/home/codespace/hadoop/share/hadoop/common/lib/javax.servlet-api-3.1.0.jar:/home/codespace/hadoop/share/hadoop/common/lib/commons-lang3-3.12.0.jar:/home/codespace/hadoop/share/hadoop/common/lib/kerb-simplekdc-1.0.1.jar:/home/codespace/hadoop/share/hadoop/common/lib/jersey-server-1.19.4.jar:/home/codespace/hadoop/share/hadoop/common/lib/netty-transport-native-kqueue-4.1.89.Final-osx-aarch_64.jar:/home/codespace/hadoop/share/hadoop/common/lib/kerb-admin-1.0.1.jar:/home/codespace/hadoop/share/hadoop/common/lib/netty-transport-sctp-4.1.89.Final.jar:/home/codespace/hadoop/share/hadoop/common/lib/kerby-asn1-1.0.1.jar:/home/codespace/hadoop/share/hadoop/common/lib/commons-net-3.9.0.jar:/home/codespace/hadoop/share/hadoop/common/lib/slf4j-api-1.7.36.jar:/home/codespace/hadoop/share/hadoop/common/lib/httpclient-4.5.13.jar:/home/codespace/hadoop/share/hadoop/common/lib/commons-io-2.8.0.jar:/home/codespace/hadoop/share/hadoop/common/lib/netty-resolver-4.1.89.Final.jar:/home/codespace/hadoop/share/hadoop/common/lib/netty-handler-ssl-ocsp-4.1.89.Final.jar:/home/codespace/hadoop/share/hadoop/common/lib/netty-buffer-4.1.89.Final.jar:/home/codespace/hadoop/share/hadoop/common/lib/netty-transport-4.1.89.Final.jar:/home/codespace/hadoop/share/hadoop/common/lib/commons-collections-3.2.2.jar:/home/codespace/hadoop/share/hadoop/common/lib/netty-transport-native-epoll-4.1.89.Final-linux-aarch_64.jar:/home/codespace/hadoop/share/hadoop/common/lib/kerby-pkix-1.0.1.jar:/home/codespace/hadoop/share/hadoop/common/lib/netty-codec-http-4.1.89.Final.jar:/home/codespace/hadoop/share/hadoop/common/lib/netty-codec-memcache-4.1.89.Final.jar:/home/codespace/hadoop/share/hadoop/common/lib/netty-handler-proxy-4.1.89.Final.jar:/home/codespace/hadoop/share/hadoop/common/lib/jaxb-api-2.2.11.jar:/home/codespace/hadoop/share/hadoop/common/lib/commons-beanutils-1.9.4.jar:/home/codespace/hadoop/share/hadoop/common/lib/netty-transport-native-kqueue-4.1.89.Final-osx-x86_64.jar:/home/codespace/hadoop/share/hadoop/common/lib/commons-compress-1.21.jar:/home/codespace/hadoop/share/hadoop/common/lib/kerby-util-1.0.1.jar:/home/codespace/hadoop/share/hadoop/common/lib/commons-daemon-1.0.13.jar:/home/codespace/hadoop/share/hadoop/common/lib/hadoop-annotations-3.3.6.jar:/home/codespace/hadoop/share/hadoop/common/lib/netty-resolver-dns-native-macos-4.1.89.Final-osx-aarch_64.jar:/home/codespace/hadoop/share/hadoop/common/lib/commons-text-1.10.0.jar:/home/codespace/hadoop/share/hadoop/common/lib/netty-codec-4.1.89.Final.jar:/home/codespace/hadoop/share/hadoop/common/lib/netty-codec-socks-4.1.89.Final.jar:/home/codespace/hadoop/share/hadoop/common/lib/audience-annotations-0.5.0.jar:/home/codespace/hadoop/share/hadoop/common/lib/jetty-util-ajax-9.4.51.v20230217.jar:/home/codespace/hadoop/share/hadoop/common/lib/kerb-core-1.0.1.jar:/home/codespace/hadoop/share/hadoop/common/lib/protobuf-java-2.5.0.jar:/home/codespace/hadoop/share/hadoop/common/lib/jetty-servlet-9.4.51.v20230217.jar:/home/codespace/hadoop/share/hadoop/common/lib/kerb-crypto-1.0.1.jar:/home/codespace/hadoop/share/hadoop/common/lib/curator-recipes-5.2.0.jar:/home/codespace/hadoop/share/hadoop/common/lib/netty-codec-http2-4.1.89.Final.jar:/home/codespace/hadoop/share/hadoop/common/lib/jackson-core-asl-1.9.13.jar:/home/codespace/hadoop/share/hadoop/common/lib/netty-transport-rxtx-4.1.89.Final.jar:/home/codespace/hadoop/share/hadoop/common/lib/netty-all-4.1.89.Final.jar:/home/codespace/hadoop/share/hadoop/common/lib/jsr305-3.0.2.jar:/home/codespace/hadoop/share/hadoop/common/lib/dnsjava-2.1.7.jar:/home/codespace/hadoop/share/hadoop/common/lib/kerby-xdr-1.0.1.jar:/home/codespace/hadoop/share/hadoop/common/lib/checker-qual-2.5.2.jar:/home/codespace/hadoop/share/hadoop/common/lib/jackson-mapper-asl-1.9.13.jar:/home/codespace/hadoop/share/hadoop/common/lib/netty-resolver-dns-4.1.89.Final.jar:/home/codespace/hadoop/share/hadoop/common/lib/jackson-core-2.12.7.jar:/home/codespace/hadoop/share/hadoop/common/lib/j2objc-annotations-1.1.jar:/home/codespace/hadoop/share/hadoop/common/lib/netty-transport-native-epoll-4.1.89.Final-linux-x86_64.jar:/home/codespace/hadoop/share/hadoop/common/lib/jetty-server-9.4.51.v20230217.jar:/home/codespace/hadoop/share/hadoop/common/lib/curator-framework-5.2.0.jar:/home/codespace/hadoop/share/hadoop/common/lib/netty-codec-xml-4.1.89.Final.jar:/home/codespace/hadoop/share/hadoop/common/lib/kerb-server-1.0.1.jar:/home/codespace/hadoop/share/hadoop/common/lib/reload4j-1.2.22.jar:/home/codespace/hadoop/share/hadoop/common/lib/kerb-identity-1.0.1.jar:/home/codespace/hadoop/share/hadoop/common/lib/jetty-http-9.4.51.v20230217.jar:/home/codespace/hadoop/share/hadoop/common/hadoop-nfs-3.3.6.jar:/home/codespace/hadoop/share/hadoop/common/hadoop-common-3.3.6-tests.jar:/home/codespace/hadoop/share/hadoop/common/hadoop-registry-3.3.6.jar:/home/codespace/hadoop/share/hadoop/common/hadoop-kms-3.3.6.jar:/home/codespace/hadoop/share/hadoop/common/hadoop-common-3.3.6.jar:/home/codespace/hadoop/share/hadoop/hdfs:/home/codespace/hadoop/share/hadoop/hdfs/lib/jsr311-api-1.1.1.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/commons-math3-3.1.1.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/kerby-config-1.0.1.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/netty-transport-classes-epoll-4.1.89.Final.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/commons-logging-1.1.3.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/token-provider-1.0.1.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/jetty-xml-9.4.51.v20230217.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/metrics-core-3.2.4.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/guava-27.0-jre.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/hadoop-shaded-guava-1.1.1.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/netty-handler-4.1.89.Final.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/paranamer-2.3.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/okhttp-4.9.3.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/httpcore-4.4.13.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/HikariCP-java7-2.4.12.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/failureaccess-1.0.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/commons-cli-1.2.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/jackson-databind-2.12.7.1.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/json-simple-1.1.1.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/jetty-util-9.4.51.v20230217.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/kerb-client-1.0.1.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/netty-codec-mqtt-4.1.89.Final.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/netty-transport-classes-kqueue-4.1.89.Final.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/avro-1.7.7.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/stax2-api-4.2.1.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/jettison-1.5.4.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/jetty-io-9.4.51.v20230217.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/commons-configuration2-2.8.0.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/leveldbjni-all-1.8.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/woodstox-core-5.4.0.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/jetty-webapp-9.4.51.v20230217.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/netty-transport-udt-4.1.89.Final.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/hadoop-auth-3.3.6.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/jackson-annotations-2.12.7.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/kerb-common-1.0.1.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/jersey-json-1.20.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/netty-codec-stomp-4.1.89.Final.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/kerb-util-1.0.1.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/jetty-security-9.4.51.v20230217.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/jaxb-impl-2.2.3-1.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/hadoop-shaded-protobuf_3_7-1.1.1.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/netty-resolver-dns-native-macos-4.1.89.Final-osx-x86_64.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/re2j-1.1.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/jcip-annotations-1.0-1.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/zookeeper-jute-3.6.3.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/netty-transport-native-unix-common-4.1.89.Final.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/okio-2.8.0.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/jsch-0.1.55.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/netty-resolver-dns-classes-macos-4.1.89.Final.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/jersey-core-1.19.4.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/curator-client-5.2.0.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/netty-common-4.1.89.Final.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/jakarta.activation-api-1.2.1.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/netty-codec-dns-4.1.89.Final.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/nimbus-jose-jwt-9.8.1.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/netty-codec-smtp-4.1.89.Final.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/animal-sniffer-annotations-1.17.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/jersey-servlet-1.19.4.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/netty-codec-redis-4.1.89.Final.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/gson-2.9.0.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/snappy-java-1.1.8.2.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/commons-codec-1.15.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/zookeeper-3.6.3.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/netty-codec-haproxy-4.1.89.Final.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/javax.servlet-api-3.1.0.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/commons-lang3-3.12.0.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/kerb-simplekdc-1.0.1.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/jersey-server-1.19.4.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/netty-transport-native-kqueue-4.1.89.Final-osx-aarch_64.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/kerb-admin-1.0.1.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/netty-transport-sctp-4.1.89.Final.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/kerby-asn1-1.0.1.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/commons-net-3.9.0.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/httpclient-4.5.13.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/commons-io-2.8.0.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/netty-resolver-4.1.89.Final.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/netty-handler-ssl-ocsp-4.1.89.Final.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/netty-buffer-4.1.89.Final.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/netty-transport-4.1.89.Final.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/commons-collections-3.2.2.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/netty-transport-native-epoll-4.1.89.Final-linux-aarch_64.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/kerby-pkix-1.0.1.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/netty-3.10.6.Final.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/netty-codec-http-4.1.89.Final.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/netty-codec-memcache-4.1.89.Final.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/kotlin-stdlib-1.4.10.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/netty-handler-proxy-4.1.89.Final.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/jaxb-api-2.2.11.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/commons-beanutils-1.9.4.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/netty-transport-native-kqueue-4.1.89.Final-osx-x86_64.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/commons-compress-1.21.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/kerby-util-1.0.1.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/commons-daemon-1.0.13.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/hadoop-annotations-3.3.6.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/netty-resolver-dns-native-macos-4.1.89.Final-osx-aarch_64.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/kotlin-stdlib-common-1.4.10.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/commons-text-1.10.0.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/netty-codec-4.1.89.Final.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/netty-codec-socks-4.1.89.Final.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/audience-annotations-0.5.0.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/jetty-util-ajax-9.4.51.v20230217.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/kerb-core-1.0.1.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/protobuf-java-2.5.0.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/jetty-servlet-9.4.51.v20230217.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/kerb-crypto-1.0.1.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/curator-recipes-5.2.0.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/netty-codec-http2-4.1.89.Final.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/jackson-core-asl-1.9.13.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/netty-transport-rxtx-4.1.89.Final.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/netty-all-4.1.89.Final.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/jsr305-3.0.2.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/dnsjava-2.1.7.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/kerby-xdr-1.0.1.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/checker-qual-2.5.2.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/jackson-mapper-asl-1.9.13.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/netty-resolver-dns-4.1.89.Final.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/jackson-core-2.12.7.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/j2objc-annotations-1.1.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/netty-transport-native-epoll-4.1.89.Final-linux-x86_64.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/jetty-server-9.4.51.v20230217.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/curator-framework-5.2.0.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/netty-codec-xml-4.1.89.Final.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/kerb-server-1.0.1.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/reload4j-1.2.22.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/kerb-identity-1.0.1.jar:/home/codespace/hadoop/share/hadoop/hdfs/lib/jetty-http-9.4.51.v20230217.jar:/home/codespace/hadoop/share/hadoop/hdfs/hadoop-hdfs-rbf-3.3.6.jar:/home/codespace/hadoop/share/hadoop/hdfs/hadoop-hdfs-client-3.3.6.jar:/home/codespace/hadoop/share/hadoop/hdfs/hadoop-hdfs-rbf-3.3.6-tests.jar:/home/codespace/hadoop/share/hadoop/hdfs/hadoop-hdfs-client-3.3.6-tests.jar:/home/codespace/hadoop/share/hadoop/hdfs/hadoop-hdfs-httpfs-3.3.6.jar:/home/codespace/hadoop/share/hadoop/hdfs/hadoop-hdfs-native-client-3.3.6.jar:/home/codespace/hadoop/share/hadoop/hdfs/hadoop-hdfs-3.3.6-tests.jar:/home/codespace/hadoop/share/hadoop/hdfs/hadoop-hdfs-native-client-3.3.6-tests.jar:/home/codespace/hadoop/share/hadoop/hdfs/hadoop-hdfs-3.3.6.jar:/home/codespace/hadoop/share/hadoop/hdfs/hadoop-hdfs-nfs-3.3.6.jar:/home/codespace/hadoop/share/hadoop/mapreduce/hadoop-mapreduce-client-shuffle-3.3.6.jar:/home/codespace/hadoop/share/hadoop/mapreduce/hadoop-mapreduce-client-uploader-3.3.6.jar:/home/codespace/hadoop/share/hadoop/mapreduce/hadoop-mapreduce-client-app-3.3.6.jar:/home/codespace/hadoop/share/hadoop/mapreduce/hadoop-mapreduce-client-common-3.3.6.jar:/home/codespace/hadoop/share/hadoop/mapreduce/hadoop-mapreduce-client-hs-plugins-3.3.6.jar:/home/codespace/hadoop/share/hadoop/mapreduce/hadoop-mapreduce-client-core-3.3.6.jar:/home/codespace/hadoop/share/hadoop/mapreduce/hadoop-mapreduce-client-hs-3.3.6.jar:/home/codespace/hadoop/share/hadoop/mapreduce/hadoop-mapreduce-examples-3.3.6.jar:/home/codespace/hadoop/share/hadoop/mapreduce/hadoop-mapreduce-client-jobclient-3.3.6-tests.jar:/home/codespace/hadoop/share/hadoop/mapreduce/hadoop-mapreduce-client-jobclient-3.3.6.jar:/home/codespace/hadoop/share/hadoop/mapreduce/hadoop-mapreduce-client-nativetask-3.3.6.jar:/home/codespace/hadoop/share/hadoop/yarn:/home/codespace/hadoop/share/hadoop/yarn/lib/jetty-client-9.4.51.v20230217.jar:/home/codespace/hadoop/share/hadoop/yarn/lib/jakarta.xml.bind-api-2.3.2.jar:/home/codespace/hadoop/share/hadoop/yarn/lib/javax-websocket-client-impl-9.4.51.v20230217.jar:/home/codespace/hadoop/share/hadoop/yarn/lib/asm-tree-9.4.jar:/home/codespace/hadoop/share/hadoop/yarn/lib/guice-servlet-4.0.jar:/home/codespace/hadoop/share/hadoop/yarn/lib/javax.websocket-client-api-1.0.jar:/home/codespace/hadoop/share/hadoop/yarn/lib/javax-websocket-server-impl-9.4.51.v20230217.jar:/home/codespace/hadoop/share/hadoop/yarn/lib/swagger-annotations-1.5.4.jar:/home/codespace/hadoop/share/hadoop/yarn/lib/objenesis-2.6.jar:/home/codespace/hadoop/share/hadoop/yarn/lib/bcpkix-jdk15on-1.68.jar:/home/codespace/hadoop/share/hadoop/yarn/lib/snakeyaml-2.0.jar:/home/codespace/hadoop/share/hadoop/yarn/lib/websocket-client-9.4.51.v20230217.jar:/home/codespace/hadoop/share/hadoop/yarn/lib/jackson-jaxrs-base-2.12.7.jar:/home/codespace/hadoop/share/hadoop/yarn/lib/aopalliance-1.0.jar:/home/codespace/hadoop/share/hadoop/yarn/lib/jackson-jaxrs-json-provider-2.12.7.jar:/home/codespace/hadoop/share/hadoop/yarn/lib/guice-4.0.jar:/home/codespace/hadoop/share/hadoop/yarn/lib/asm-commons-9.4.jar:/home/codespace/hadoop/share/hadoop/yarn/lib/jetty-jndi-9.4.51.v20230217.jar:/home/codespace/hadoop/share/hadoop/yarn/lib/geronimo-jcache_1.0_spec-1.0-alpha-1.jar:/home/codespace/hadoop/share/hadoop/yarn/lib/jersey-guice-1.19.4.jar:/home/codespace/hadoop/share/hadoop/yarn/lib/websocket-api-9.4.51.v20230217.jar:/home/codespace/hadoop/share/hadoop/yarn/lib/jetty-plus-9.4.51.v20230217.jar:/home/codespace/hadoop/share/hadoop/yarn/lib/jline-3.9.0.jar:/home/codespace/hadoop/share/hadoop/yarn/lib/json-io-2.5.1.jar:/home/codespace/hadoop/share/hadoop/yarn/lib/websocket-common-9.4.51.v20230217.jar:/home/codespace/hadoop/share/hadoop/yarn/lib/jackson-module-jaxb-annotations-2.12.7.jar:/home/codespace/hadoop/share/hadoop/yarn/lib/jersey-client-1.19.4.jar:/home/codespace/hadoop/share/hadoop/yarn/lib/jna-5.2.0.jar:/home/codespace/hadoop/share/hadoop/yarn/lib/javax.inject-1.jar:/home/codespace/hadoop/share/hadoop/yarn/lib/ehcache-3.3.1.jar:/home/codespace/hadoop/share/hadoop/yarn/lib/fst-2.50.jar:/home/codespace/hadoop/share/hadoop/yarn/lib/mssql-jdbc-6.2.1.jre7.jar:/home/codespace/hadoop/share/hadoop/yarn/lib/websocket-servlet-9.4.51.v20230217.jar:/home/codespace/hadoop/share/hadoop/yarn/lib/javax.websocket-api-1.0.jar:/home/codespace/hadoop/share/hadoop/yarn/lib/websocket-server-9.4.51.v20230217.jar:/home/codespace/hadoop/share/hadoop/yarn/lib/java-util-1.9.0.jar:/home/codespace/hadoop/share/hadoop/yarn/lib/jetty-annotations-9.4.51.v20230217.jar:/home/codespace/hadoop/share/hadoop/yarn/lib/bcprov-jdk15on-1.68.jar:/home/codespace/hadoop/share/hadoop/yarn/hadoop-yarn-services-api-3.3.6.jar:/home/codespace/hadoop/share/hadoop/yarn/hadoop-yarn-server-router-3.3.6.jar:/home/codespace/hadoop/share/hadoop/yarn/hadoop-yarn-server-tests-3.3.6.jar:/home/codespace/hadoop/share/hadoop/yarn/hadoop-yarn-server-timeline-pluginstorage-3.3.6.jar:/home/codespace/hadoop/share/hadoop/yarn/hadoop-yarn-applications-mawo-core-3.3.6.jar:/home/codespace/hadoop/share/hadoop/yarn/hadoop-yarn-common-3.3.6.jar:/home/codespace/hadoop/share/hadoop/yarn/hadoop-yarn-server-applicationhistoryservice-3.3.6.jar:/home/codespace/hadoop/share/hadoop/yarn/hadoop-yarn-registry-3.3.6.jar:/home/codespace/hadoop/share/hadoop/yarn/hadoop-yarn-applications-distributedshell-3.3.6.jar:/home/codespace/hadoop/share/hadoop/yarn/hadoop-yarn-server-nodemanager-3.3.6.jar:/home/codespace/hadoop/share/hadoop/yarn/hadoop-yarn-server-sharedcachemanager-3.3.6.jar:/home/codespace/hadoop/share/hadoop/yarn/hadoop-yarn-api-3.3.6.jar:/home/codespace/hadoop/share/hadoop/yarn/hadoop-yarn-client-3.3.6.jar:/home/codespace/hadoop/share/hadoop/yarn/hadoop-yarn-server-common-3.3.6.jar:/home/codespace/hadoop/share/hadoop/yarn/hadoop-yarn-services-core-3.3.6.jar:/home/codespace/hadoop/share/hadoop/yarn/hadoop-yarn-server-resourcemanager-3.3.6.jar:/home/codespace/hadoop/share/hadoop/yarn/hadoop-yarn-server-web-proxy-3.3.6.jar:/home/codespace/hadoop/share/hadoop/yarn/hadoop-yarn-applications-unmanaged-am-launcher-3.3.6.jar
+STARTUP_MSG:   build = https://github.com/apache/hadoop.git -r 1be78238728da9266a4f88195058f08fd012bf9c; compiled by 'ubuntu' on 2023-06-18T08:22Z
+STARTUP_MSG:   java = 11.0.33.1
+************************************************************/
+2026-12-17 09:40:08,632 INFO namenode.NameNode: registered UNIX signal handlers for [TERM, HUP, INT]
+2026-12-17 09:40:08,841 INFO namenode.NameNode: createNameNode [-format]
+2026-12-17 09:40:09,748 INFO namenode.NameNode: Formatting using clusterid: CID-5676625e-1dd2-4191-baed-e03cbc0f3980
+2026-12-17 09:40:09,802 INFO namenode.FSEditLog: Edit logging is async:true
+2026-12-17 09:40:09,883 INFO namenode.FSNamesystem: KeyProvider: null
+2026-12-17 09:40:09,888 INFO namenode.FSNamesystem: fsLock is fair: true
+2026-12-17 09:40:09,888 INFO namenode.FSNamesystem: Detailed lock hold time metrics enabled: false
+2026-12-17 09:40:09,951 INFO namenode.FSNamesystem: fsOwner                = codespace (auth:SIMPLE)
+2026-12-17 09:40:09,951 INFO namenode.FSNamesystem: supergroup             = supergroup
+2026-12-17 09:40:09,951 INFO namenode.FSNamesystem: isPermissionEnabled    = true
+2026-12-17 09:40:09,951 INFO namenode.FSNamesystem: isStoragePolicyEnabled = true
+2026-12-17 09:40:09,952 INFO namenode.FSNamesystem: HA Enabled: false
+2026-12-17 09:40:10,029 INFO common.Util: dfs.datanode.fileio.profiling.sampling.percentage set to 0. Disabling file IO profiling
+2026-12-17 09:40:10,223 INFO blockmanagement.DatanodeManager: dfs.block.invalidate.limit : configured=1000, counted=60, effected=1000
+2026-12-17 09:40:10,223 INFO blockmanagement.DatanodeManager: dfs.namenode.datanode.registration.ip-hostname-check=true
+2026-12-17 09:40:10,227 INFO blockmanagement.BlockManager: dfs.namenode.startup.delay.block.deletion.sec is set to 000:00:00:00.000
+2026-12-17 09:40:10,227 INFO blockmanagement.BlockManager: The block deletion will start around 2026 Dec 17 09:40:10
+2026-12-17 09:40:10,229 INFO util.GSet: Computing capacity for map BlocksMap
+2026-12-17 09:40:10,229 INFO util.GSet: VM type       = 64-bit
+2026-12-17 09:40:10,231 INFO util.GSet: 2.0% max memory 1.9 GB = 39.7 MB
+2026-12-17 09:40:10,231 INFO util.GSet: capacity      = 2^22 = 4194304 entries
+2026-12-17 09:40:10,255 INFO blockmanagement.BlockManager: Storage policy satisfier is disabled
+2026-12-17 09:40:10,255 INFO blockmanagement.BlockManager: dfs.block.access.token.enable = false
+2026-12-17 09:40:10,261 INFO blockmanagement.BlockManagerSafeMode: dfs.namenode.safemode.threshold-pct = 0.999
+2026-12-17 09:40:10,261 INFO blockmanagement.BlockManagerSafeMode: dfs.namenode.safemode.min.datanodes = 0
+2026-12-17 09:40:10,261 INFO blockmanagement.BlockManagerSafeMode: dfs.namenode.safemode.extension = 30000
+2026-12-17 09:40:10,262 INFO blockmanagement.BlockManager: defaultReplication         = 1
+2026-12-17 09:40:10,262 INFO blockmanagement.BlockManager: maxReplication             = 512
+2026-12-17 09:40:10,262 INFO blockmanagement.BlockManager: minReplication             = 1
+2026-12-17 09:40:10,262 INFO blockmanagement.BlockManager: maxReplicationStreams      = 2
+2026-12-17 09:40:10,262 INFO blockmanagement.BlockManager: redundancyRecheckInterval  = 3000ms
+2026-12-17 09:40:10,263 INFO blockmanagement.BlockManager: encryptDataTransfer        = false
+2026-12-17 09:40:10,263 INFO blockmanagement.BlockManager: maxNumBlocksToLog          = 1000
+2026-12-17 09:40:10,314 INFO namenode.FSDirectory: GLOBAL serial map: bits=29 maxEntries=536870911
+2026-12-17 09:40:10,314 INFO namenode.FSDirectory: USER serial map: bits=24 maxEntries=16777215
+2026-12-17 09:40:10,314 INFO namenode.FSDirectory: GROUP serial map: bits=24 maxEntries=16777215
+2026-12-17 09:40:10,314 INFO namenode.FSDirectory: XATTR serial map: bits=24 maxEntries=16777215
+2026-12-17 09:40:10,328 INFO util.GSet: Computing capacity for map INodeMap
+2026-12-17 09:40:10,328 INFO util.GSet: VM type       = 64-bit
+2026-12-17 09:40:10,328 INFO util.GSet: 1.0% max memory 1.9 GB = 19.9 MB
+2026-12-17 09:40:10,328 INFO util.GSet: capacity      = 2^21 = 2097152 entries
+2026-12-17 09:40:10,337 INFO namenode.FSDirectory: ACLs enabled? true
+2026-12-17 09:40:10,337 INFO namenode.FSDirectory: POSIX ACL inheritance enabled? true
+2026-12-17 09:40:10,338 INFO namenode.FSDirectory: XAttrs enabled? true
+2026-12-17 09:40:10,338 INFO namenode.NameNode: Caching file names occurring more than 10 times
+2026-12-17 09:40:10,348 INFO snapshot.SnapshotManager: Loaded config captureOpenFiles: false, skipCaptureAccessTimeOnlyChange: false, snapshotDiffAllowSnapRootDescendant: true, maxSnapshotLimit: 65536
+2026-12-17 09:40:10,352 INFO snapshot.SnapshotManager: SkipList is disabled
+2026-12-17 09:40:10,360 INFO util.GSet: Computing capacity for map cachedBlocks
+2026-12-17 09:40:10,360 INFO util.GSet: VM type       = 64-bit
+2026-12-17 09:40:10,361 INFO util.GSet: 0.25% max memory 1.9 GB = 5.0 MB
+2026-12-17 09:40:10,362 INFO util.GSet: capacity      = 2^19 = 524288 entries
+2026-12-17 09:40:10,380 INFO metrics.TopMetrics: NNTop conf: dfs.namenode.top.window.num.buckets = 10
+2026-12-17 09:40:10,382 INFO metrics.TopMetrics: NNTop conf: dfs.namenode.top.num.users = 10
+2026-12-17 09:40:10,382 INFO metrics.TopMetrics: NNTop conf: dfs.namenode.top.windows.minutes = 1,5,25
+2026-12-17 09:40:10,389 INFO namenode.FSNamesystem: Retry cache on namenode is enabled
+2026-12-17 09:40:10,389 INFO namenode.FSNamesystem: Retry cache will use 0.03 of total heap and retry cache entry expiry time is 600000 millis
+2026-12-17 09:40:10,398 INFO util.GSet: Computing capacity for map NameNodeRetryCache
+2026-12-17 09:40:10,398 INFO util.GSet: VM type       = 64-bit
+2026-12-17 09:40:10,398 INFO util.GSet: 0.029999999329447746% max memory 1.9 GB = 610.1 KB
+2026-12-17 09:40:10,398 INFO util.GSet: capacity      = 2^16 = 65536 entries
+2026-12-17 09:40:10,438 INFO namenode.FSImage: Allocated new BlockPoolId: BP-1122409925-127.0.0.1-1797500410427
+2026-12-17 09:40:10,484 INFO common.Storage: Storage directory /tmp/hadoop-codespace/dfs/name has been successfully formatted.
+2026-12-17 09:40:10,538 INFO namenode.FSImageFormatProtobuf: Saving image file /tmp/hadoop-codespace/dfs/name/current/fsimage.ckpt_0000000000000000000 using no compression
+2026-12-17 09:40:10,652 INFO namenode.FSImageFormatProtobuf: Image file /tmp/hadoop-codespace/dfs/name/current/fsimage.ckpt_0000000000000000000 of size 404 bytes saved in 0 seconds .
+2026-12-17 09:40:10,676 INFO namenode.NNStorageRetentionManager: Going to retain 1 images with txid >= 0
+2026-12-17 09:40:10,710 INFO namenode.FSNamesystem: Stopping services started for active state
+2026-12-17 09:40:10,710 INFO namenode.FSNamesystem: Stopping services started for standby state
+2026-12-17 09:40:10,716 INFO namenode.FSImage: FSImageSaver clean checkpoint: txid=0 when meet shutdown.
+2026-12-17 09:40:10,717 INFO namenode.NameNode: SHUTDOWN_MSG: 
+/************************************************************
+SHUTDOWN_MSG: Shutting down NameNode at codespaces-8fbb40/127.0.0.1
+************************************************************/
+@a9052246006-dot ➜ ~/hadoop/etc/hadoop $ start-dfs.sh
+start-yarn.sh
+mapred --daemon start historyserver
+jps
+Starting namenodes on [localhost]
+Starting datanodes
+Starting secondary namenodes [codespaces-8fbb40]
+codespaces-8fbb40: Warning: Permanently added 'codespaces-8fbb40' (ED25519) to the list of known hosts.
+Starting resourcemanager
+Starting nodemanagers
+15617 NodeManager
+14963 DataNode
+15494 ResourceManager
+15914 Jps
+14810 NameNode
+15178 SecondaryNameNode
+15822 JobHistoryServer
+@a9052246006-dot ➜ ~/hadoop/etc/hadoop $ hdfs dfs -mkdir /data
+@a9052246006-dot ➜ ~/hadoop/etc/hadoop $ ls
+capacity-scheduler.xml  hadoop-env.sh                     hdfs-site.xml            kms-env.sh            mapred-env.sh               ssl-server.xml.example         yarn-site.xml
+configuration.xsl       hadoop-metrics2.properties        httpfs-env.sh            kms-log4j.properties  mapred-queues.xml.template  user_ec_policies.xml.template  yarnservice-log4j.properties
+container-executor.cfg  hadoop-policy.xml                 httpfs-log4j.properties  kms-site.xml          mapred-site.xml             workers
+core-site.xml           hadoop-user-functions.sh.example  httpfs-site.xml          log4j.properties      shellprofile.d              yarn-env.cmd
+hadoop-env.cmd          hdfs-rbf-site.xml                 kms-acls.xml             mapred-env.cmd        ssl-client.xml.example      yarn-env.sh
+@a9052246006-dot ➜ ~/hadoop/etc/hadoop $ hdfs ls
+ERROR: ls is not COMMAND nor fully qualified CLASSNAME.
+Usage: hdfs [OPTIONS] SUBCOMMAND [SUBCOMMAND OPTIONS]
+
+  OPTIONS is none or any of:
+
+--buildpaths                       attempt to add class files from build tree
+--config dir                       Hadoop config directory
+--daemon (start|status|stop)       operate on a daemon
+--debug                            turn on shell script debug mode
+--help                             usage information
+--hostnames list[,of,host,names]   hosts to use in worker mode
+--hosts filename                   list of hosts to use in worker mode
+--loglevel level                   set the log4j level for this command
+--workers                          turn on worker mode
+
+  SUBCOMMAND is one of:
+
+
+    Admin Commands:
+
+cacheadmin           configure the HDFS cache
+crypto               configure HDFS encryption zones
+debug                run a Debug Admin to execute HDFS debug commands
+dfsadmin             run a DFS admin client
+dfsrouteradmin       manage Router-based federation
+ec                   run a HDFS ErasureCoding CLI
+fsck                 run a DFS filesystem checking utility
+haadmin              run a DFS HA admin client
+jmxget               get JMX exported values from NameNode or DataNode.
+oev                  apply the offline edits viewer to an edits file
+oiv                  apply the offline fsimage viewer to an fsimage
+oiv_legacy           apply the offline fsimage viewer to a legacy fsimage
+storagepolicies      list/get/set/satisfyStoragePolicy block storage policies
+
+    Client Commands:
+
+classpath            prints the class path needed to get the hadoop jar and the required libraries
+dfs                  run a filesystem command on the file system
+envvars              display computed Hadoop environment variables
+fetchdt              fetch a delegation token from the NameNode
+getconf              get config values from configuration
+groups               get the groups which users belong to
+lsSnapshottableDir   list all snapshottable dirs owned by the current user
+snapshotDiff         diff two snapshots of a directory or diff the current directory contents with a snapshot
+version              print the version
+
+    Daemon Commands:
+
+balancer             run a cluster balancing utility
+datanode             run a DFS datanode
+dfsrouter            run the DFS router
+diskbalancer         Distributes data evenly among disks on a given node
+httpfs               run HttpFS server, the HDFS HTTP Gateway
+journalnode          run the DFS journalnode
+mover                run a utility to move block replicas across storage types
+namenode             run the DFS namenode
+nfs3                 run an NFS version 3 gateway
+portmap              run a portmap service
+secondarynamenode    run the DFS secondary namenode
+sps                  run external storagepolicysatisfier
+zkfc                 run the ZK Failover Controller daemon
+
+SUBCOMMAND may print help when invoked w/o parameters or with -h.
+@a9052246006-dot ➜ ~/hadoop/etc/hadoop $ hdfs dfs ls
+ls: Unknown command
+Did you mean -ls?  This command begins with a dash.
+Usage: hadoop fs [generic options]
+        [-appendToFile [-n] <localsrc> ... <dst>]
+        [-cat [-ignoreCrc] <src> ...]
+        [-checksum [-v] <src> ...]
+        [-chgrp [-R] GROUP PATH...]
+        [-chmod [-R] <MODE[,MODE]... | OCTALMODE> PATH...]
+        [-chown [-R] [OWNER][:[GROUP]] PATH...]
+        [-concat <target path> <src path> <src path> ...]
+        [-copyFromLocal [-f] [-p] [-l] [-d] [-t <thread count>] [-q <thread pool queue size>] <localsrc> ... <dst>]
+        [-copyToLocal [-f] [-p] [-crc] [-ignoreCrc] [-t <thread count>] [-q <thread pool queue size>] <src> ... <localdst>]
+        [-count [-q] [-h] [-v] [-t [<storage type>]] [-u] [-x] [-e] [-s] <path> ...]
+        [-cp [-f] [-p | -p[topax]] [-d] [-t <thread count>] [-q <thread pool queue size>] <src> ... <dst>]
+        [-createSnapshot <snapshotDir> [<snapshotName>]]
+        [-deleteSnapshot <snapshotDir> <snapshotName>]
+        [-df [-h] [<path> ...]]
+        [-du [-s] [-h] [-v] [-x] <path> ...]
+        [-expunge [-immediate] [-fs <path>]]
+        [-find <path> ... <expression> ...]
+        [-get [-f] [-p] [-crc] [-ignoreCrc] [-t <thread count>] [-q <thread pool queue size>] <src> ... <localdst>]
+        [-getfacl [-R] <path>]
+        [-getfattr [-R] {-n name | -d} [-e en] <path>]
+        [-getmerge [-nl] [-skip-empty-file] <src> <localdst>]
+        [-head <file>]
+        [-help [cmd ...]]
+        [-ls [-C] [-d] [-h] [-q] [-R] [-t] [-S] [-r] [-u] [-e] [<path> ...]]
+        [-mkdir [-p] <path> ...]
+        [-moveFromLocal [-f] [-p] [-l] [-d] <localsrc> ... <dst>]
+        [-moveToLocal <src> <localdst>]
+        [-mv <src> ... <dst>]
+        [-put [-f] [-p] [-l] [-d] [-t <thread count>] [-q <thread pool queue size>] <localsrc> ... <dst>]
+        [-renameSnapshot <snapshotDir> <oldName> <newName>]
+        [-rm [-f] [-r|-R] [-skipTrash] [-safely] <src> ...]
+        [-rmdir [--ignore-fail-on-non-empty] <dir> ...]
+        [-setfacl [-R] [{-b|-k} {-m|-x <acl_spec>} <path>]|[--set <acl_spec> <path>]]
+        [-setfattr {-n name [-v value] | -x name} <path>]
+        [-setrep [-R] [-w] <rep> <path> ...]
+        [-stat [format] <path> ...]
+        [-tail [-f] [-s <sleep interval>] <file>]
+        [-test -[defswrz] <path>]
+        [-text [-ignoreCrc] <src> ...]
+        [-touch [-a] [-m] [-t TIMESTAMP (yyyyMMdd:HHmmss) ] [-c] <path> ...]
+        [-touchz <path> ...]
+        [-truncate [-w] <length> <path> ...]
+        [-usage [cmd ...]]
+
+Generic options supported are:
+-conf <configuration file>        specify an application configuration file
+-D <property=value>               define a value for a given property
+-fs <file:///|hdfs://namenode:port> specify default filesystem URL to use, overrides 'fs.defaultFS' property from configurations.
+-jt <local|resourcemanager:port>  specify a ResourceManager
+-files <file1,...>                specify a comma-separated list of files to be copied to the map reduce cluster
+-libjars <jar1,...>               specify a comma-separated list of jar files to be included in the classpath
+-archives <archive1,...>          specify a comma-separated list of archives to be unarchived on the compute machines
+
+The general command line syntax is:
+command [genericOptions] [commandOptions]
+
+@a9052246006-dot ➜ ~/hadoop/etc/hadoop $ hdfs dfs -mkdir -p /data/logs/2026
+@a9052246006-dot ➜ ~/hadoop/etc/hadoop $ echo "Hadoop File Management" > sample.txt
+@a9052246006-dot ➜ ~/hadoop/etc/hadoop $ ls
+capacity-scheduler.xml  hadoop-env.sh                     hdfs-site.xml            kms-env.sh            mapred-env.sh               ssl-client.xml.example         yarn-env.sh
+configuration.xsl       hadoop-metrics2.properties        httpfs-env.sh            kms-log4j.properties  mapred-queues.xml.template  ssl-server.xml.example         yarn-site.xml
+container-executor.cfg  hadoop-policy.xml                 httpfs-log4j.properties  kms-site.xml          mapred-site.xml             user_ec_policies.xml.template  yarnservice-log4j.properties
+core-site.xml           hadoop-user-functions.sh.example  httpfs-site.xml          log4j.properties      sample.txt                  workers
+hadoop-env.cmd          hdfs-rbf-site.xml                 kms-acls.xml             mapred-env.cmd        shellprofile.d              yarn-env.cmd
+@a9052246006-dot ➜ ~/hadoop/etc/hadoop $ cat sample.txt
+Hadoop File Management
+@a9052246006-dot ➜ ~/hadoop/etc/hadoop $ hdfs dfs -put sample.txt /data
+@a9052246006-dot ➜ ~/hadoop/etc/hadoop $ hdfs dfs -ls /data
+Found 2 items
+drwxr-xr-x   - codespace supergroup          0 2026-12-17 10:00 /data/logs
+-rw-r--r--   1 codespace supergroup         23 2026-12-17 10:00 /data/sample.txt
+@a9052246006-dot ➜ ~/hadoop/etc/hadoop $ hdfs dfs -cat /data/sample.txt
+Hadoop File Management
+@a9052246006-dot ➜ ~/hadoop/etc/hadoop $ hdfs dfs -get /data/sample.txt
+get: `sample.txt': File exists
+@a9052246006-dot ➜ ~/hadoop/etc/hadoop $ hdfs dfs -cp /data/sample.txt /data/sample_copy.txt
+@a9052246006-dot ➜ ~/hadoop/etc/hadoop $ hdfs dfs -rm /data/sample.txt
+Deleted /data/sample.txt
+@a9052246006-dot ➜ ~/hadoop/etc/hadoop $ hdfs dfs -rmdir /data/logs/2026
+@a9052246006-dot ➜ ~/hadoop/etc/hadoop $ hdfs dfs -rm -r /data
+Deleted /data
+@a9052246006-dot ➜ ~/hadoop/etc/hadoop $ start-all.sh
+WARNING: Attempting to start all Apache Hadoop daemons as codespace in 10 seconds.
+WARNING: This is not a recommended production deployment configuration.
+WARNING: Use CTRL-C to abort.
+^C
+@a9052246006-dot ➜ ~/hadoop/etc/hadoop $ start-all.sh
+WARNING: Attempting to start all Apache Hadoop daemons as codespace in 10 seconds.
+WARNING: This is not a recommended production deployment configuration.
+WARNING: Use CTRL-C to abort.
+Starting namenodes on [localhost]
+localhost: namenode is running as process 14810.  Stop it first and ensure /tmp/hadoop-codespace-namenode.pid file is empty before retry.
+Starting datanodes
+localhost: datanode is running as process 14963.  Stop it first and ensure /tmp/hadoop-codespace-datanode.pid file is empty before retry.
+Starting secondary namenodes [codespaces-8fbb40]
+codespaces-8fbb40: secondarynamenode is running as process 15178.  Stop it first and ensure /tmp/hadoop-codespace-secondarynamenode.pid file is empty before retry.
+Starting resourcemanager
+resourcemanager is running as process 15494.  Stop it first and ensure /tmp/hadoop-codespace-resourcemanager.pid file is empty before retry.
+Starting nodemanagers
+localhost: nodemanager is running as process 15617.  Stop it first and ensure /tmp/hadoop-codespace-nodemanager.pid file is empty before retry.
+@a9052246006-dot ➜ ~/hadoop/etc/hadoop $ jps
+15617 NodeManager
+14963 DataNode
+15494 ResourceManager
+28055 Jps
+14810 NameNode
+15178 SecondaryNameNode
+15822 JobHistoryServer
+@a9052246006-dot ➜ ~/hadoop/etc/hadoop $ nano sample.txt
+@a9052246006-dot ➜ ~/hadoop/etc/hadoop $ hdfs dfs -mkdir -p /input
+@a9052246006-dot ➜ ~/hadoop/etc/hadoop $ hdfs dfs -put sample.txt /input
+@a9052246006-dot ➜ ~/hadoop/etc/hadoop $ hadoop jar $HADOOP_HOME/share/hadoop/mapreduce/Hadoop-
+mapreduce-examples-*.jar wordcount /input /output
+JAR does not exist or is not a normal file: /home/codespace/hadoop/share/hadoop/mapreduce/Hadoop-
+bash: mapreduce-examples-*.jar: command not found
+@a9052246006-dot ➜ ~/hadoop/etc/hadoop $ hadoop jar $HADOOP_HOME/share/hadoop/mapreduce/Hadoop-
+mapreduce-examples-*.jar
+JAR does not exist or is not a normal file: /home/codespace/hadoop/share/hadoop/mapreduce/Hadoop-
+bash: mapreduce-examples-*.jar: command not found
+@a9052246006-dot ➜ ~/hadoop/etc/hadoop $ hadoop jar $HADOOP_HOME/share/hadoop/mapreduce/Hadoop-
+mapreduce-examples-*.jar wordcount /input /output
+JAR does not exist or is not a normal file: /home/codespace/hadoop/share/hadoop/mapreduce/Hadoop-
+bash: mapreduce-examples-*.jar: command not found
+@a9052246006-dot ➜ ~/hadoop/etc/hadoop $ hadoop jar $HADOOP_HOME/share/hadoop/mapreduce/hadoop-mapreduce-examples-*.jar wordcount /input /output
+2026-12-17 10:08:34,986 INFO client.DefaultNoHARMFailoverProxyProvider: Connecting to ResourceManager at /0.0.0.0:8032
+2026-12-17 10:08:35,573 INFO mapreduce.JobResourceUploader: Disabling Erasure Coding for path: /tmp/hadoop-yarn/staging/codespace/.staging/job_1797500463143_0001
+2026-12-17 10:08:36,329 INFO input.FileInputFormat: Total input files to process : 1
+2026-12-17 10:08:36,819 INFO mapreduce.JobSubmitter: number of splits:1
+2026-12-17 10:08:37,516 INFO mapreduce.JobSubmitter: Submitting tokens for job: job_1797500463143_0001
+2026-12-17 10:08:37,516 INFO mapreduce.JobSubmitter: Executing with tokens: []
+2026-12-17 10:08:37,733 INFO conf.Configuration: resource-types.xml not found
+2026-12-17 10:08:37,734 INFO resource.ResourceUtils: Unable to find 'resource-types.xml'.
+2026-12-17 10:08:38,291 INFO impl.YarnClientImpl: Submitted application application_1797500463143_0001
+2026-12-17 10:08:38,478 INFO mapreduce.Job: The url to track the job: http://localhost:8088/proxy/application_1797500463143_0001/
+2026-12-17 10:08:38,482 INFO mapreduce.Job: Running job: job_1797500463143_0001
+2026-12-17 10:08:43,598 INFO mapreduce.Job: Job job_1797500463143_0001 running in uber mode : false
+2026-12-17 10:08:43,601 INFO mapreduce.Job:  map 0% reduce 0%
+2026-12-17 10:08:43,617 INFO mapreduce.Job: Job job_1797500463143_0001 failed with state FAILED due to: Application application_1797500463143_0001 failed 2 times due to AM Container for appattempt_1797500463143_0001_000002 exited with  exitCode: 1
+Failing this attempt.Diagnostics: [2026-12-17 10:08:43.389]Exception from container-launch.
+Container id: container_1797500463143_0001_02_000001
+Exit code: 1
+
+[2026-12-17 10:08:43.394]Container exited with a non-zero exit code 1. Error file: prelaunch.err.
+Last 4096 bytes of prelaunch.err :
+Last 4096 bytes of stderr :
+Error: Could not find or load main class org.apache.hadoop.mapreduce.v2.app.MRAppMaster
+Caused by: java.lang.ClassNotFoundException: org.apache.hadoop.mapreduce.v2.app.MRAppMaster
+
+Please check whether your <HADOOP_HOME>/etc/hadoop/mapred-site.xml contains the below configuration:
+<property>
+  <name>yarn.app.mapreduce.am.env</name>
+  <value>HADOOP_MAPRED_HOME=${full path of your hadoop distribution directory}</value>
+</property>
+<property>
+  <name>mapreduce.map.env</name>
+  <value>HADOOP_MAPRED_HOME=${full path of your hadoop distribution directory}</value>
+</property>
+<property>
+  <name>mapreduce.reduce.env</name>
+  <value>HADOOP_MAPRED_HOME=${full path of your hadoop distribution directory}</value>
+</property>
+
+[2026-12-17 10:08:43.395]Container exited with a non-zero exit code 1. Error file: prelaunch.err.
+Last 4096 bytes of prelaunch.err :
+Last 4096 bytes of stderr :
+Error: Could not find or load main class org.apache.hadoop.mapreduce.v2.app.MRAppMaster
+Caused by: java.lang.ClassNotFoundException: org.apache.hadoop.mapreduce.v2.app.MRAppMaster
+
+Please check whether your <HADOOP_HOME>/etc/hadoop/mapred-site.xml contains the below configuration:
+<property>
+  <name>yarn.app.mapreduce.am.env</name>
+  <value>HADOOP_MAPRED_HOME=${full path of your hadoop distribution directory}</value>
+</property>
+<property>
+  <name>mapreduce.map.env</name>
+  <value>HADOOP_MAPRED_HOME=${full path of your hadoop distribution directory}</value>
+</property>
+<property>
+  <name>mapreduce.reduce.env</name>
+  <value>HADOOP_MAPRED_HOME=${full path of your hadoop distribution directory}</value>
+</property>
+
+For more detailed output, check the application tracking page: http://localhost:8088/cluster/app/application_1797500463143_0001 Then click on links to logs of each attempt.
+. Failing the application.
+2026-12-17 10:08:43,643 INFO mapreduce.Job: Counters: 0
+@a9052246006-dot ➜ ~/hadoop/etc/hadoop $ hdfs dfs -cat /output/part-r-00000
+cat: `/output/part-r-00000': No such file or directory
+@a9052246006-dot ➜ ~/hadoop/etc/hadoop $ hdfs dfs -cat
+-cat: Not enough arguments: expected 1 but got 0
+Usage: hadoop fs [generic options]
+        [-appendToFile [-n] <localsrc> ... <dst>]
+        [-cat [-ignoreCrc] <src> ...]
+        [-checksum [-v] <src> ...]
+        [-chgrp [-R] GROUP PATH...]
+        [-chmod [-R] <MODE[,MODE]... | OCTALMODE> PATH...]
+        [-chown [-R] [OWNER][:[GROUP]] PATH...]
+        [-concat <target path> <src path> <src path> ...]
+        [-copyFromLocal [-f] [-p] [-l] [-d] [-t <thread count>] [-q <thread pool queue size>] <localsrc> ... <dst>]
+        [-copyToLocal [-f] [-p] [-crc] [-ignoreCrc] [-t <thread count>] [-q <thread pool queue size>] <src> ... <localdst>]
+        [-count [-q] [-h] [-v] [-t [<storage type>]] [-u] [-x] [-e] [-s] <path> ...]
+        [-cp [-f] [-p | -p[topax]] [-d] [-t <thread count>] [-q <thread pool queue size>] <src> ... <dst>]
+        [-createSnapshot <snapshotDir> [<snapshotName>]]
+        [-deleteSnapshot <snapshotDir> <snapshotName>]
+        [-df [-h] [<path> ...]]
+        [-du [-s] [-h] [-v] [-x] <path> ...]
+        [-expunge [-immediate] [-fs <path>]]
+        [-find <path> ... <expression> ...]
+        [-get [-f] [-p] [-crc] [-ignoreCrc] [-t <thread count>] [-q <thread pool queue size>] <src> ... <localdst>]
+        [-getfacl [-R] <path>]
+        [-getfattr [-R] {-n name | -d} [-e en] <path>]
+        [-getmerge [-nl] [-skip-empty-file] <src> <localdst>]
+        [-head <file>]
+        [-help [cmd ...]]
+        [-ls [-C] [-d] [-h] [-q] [-R] [-t] [-S] [-r] [-u] [-e] [<path> ...]]
+        [-mkdir [-p] <path> ...]
+        [-moveFromLocal [-f] [-p] [-l] [-d] <localsrc> ... <dst>]
+        [-moveToLocal <src> <localdst>]
+        [-mv <src> ... <dst>]
+        [-put [-f] [-p] [-l] [-d] [-t <thread count>] [-q <thread pool queue size>] <localsrc> ... <dst>]
+        [-renameSnapshot <snapshotDir> <oldName> <newName>]
+        [-rm [-f] [-r|-R] [-skipTrash] [-safely] <src> ...]
+        [-rmdir [--ignore-fail-on-non-empty] <dir> ...]
+        [-setfacl [-R] [{-b|-k} {-m|-x <acl_spec>} <path>]|[--set <acl_spec> <path>]]
+        [-setfattr {-n name [-v value] | -x name} <path>]
+        [-setrep [-R] [-w] <rep> <path> ...]
+        [-stat [format] <path> ...]
+        [-tail [-f] [-s <sleep interval>] <file>]
+        [-test -[defswrz] <path>]
+        [-text [-ignoreCrc] <src> ...]
+        [-touch [-a] [-m] [-t TIMESTAMP (yyyyMMdd:HHmmss) ] [-c] <path> ...]
+        [-touchz <path> ...]
+        [-truncate [-w] <length> <path> ...]
+        [-usage [cmd ...]]
+
+Generic options supported are:
+-conf <configuration file>        specify an application configuration file
+-D <property=value>               define a value for a given property
+-fs <file:///|hdfs://namenode:port> specify default filesystem URL to use, overrides 'fs.defaultFS' property from configurations.
+-jt <local|resourcemanager:port>  specify a ResourceManager
+-files <file1,...>                specify a comma-separated list of files to be copied to the map reduce cluster
+-libjars <jar1,...>               specify a comma-separated list of jar files to be included in the classpath
+-archives <archive1,...>          specify a comma-separated list of archives to be unarchived on the compute machines
+
+The general command line syntax is:
+command [genericOptions] [commandOptions]
+
+Usage: hadoop fs [generic options] -cat [-ignoreCrc] <src> ...
+@a9052246006-dot ➜ ~/hadoop/etc/hadoop $ hdfs dfs -cat /output/part-r-00000
+cat: `/output/part-r-00000': No such file or directory
+@a9052246006-dot ➜ ~/hadoop/etc/hadoop $ ls
+capacity-scheduler.xml  hadoop-env.sh                     hdfs-site.xml            kms-env.sh            mapred-env.sh               ssl-client.xml.example         yarn-env.sh
+configuration.xsl       hadoop-metrics2.properties        httpfs-env.sh            kms-log4j.properties  mapred-queues.xml.template  ssl-server.xml.example         yarn-site.xml
+container-executor.cfg  hadoop-policy.xml                 httpfs-log4j.properties  kms-site.xml          mapred-site.xml             user_ec_policies.xml.template  yarnservice-log4j.properties
+core-site.xml           hadoop-user-functions.sh.example  httpfs-site.xml          log4j.properties      sample.txt                  workers
+hadoop-env.cmd          hdfs-rbf-site.xml                 kms-acls.xml             mapred-env.cmd        shellprofile.d              yarn-env.cmd
+@a9052246006-dot ➜ ~/hadoop/etc/hadoop $ cat << 'EOF' > /home/codespace/hadoop/etc/hadoop/mapred-site.xml
+<?xml version="1.0"?>
+<?xml-stylesheet type="text/xsl" href="configuration.xsl"?>
+<configuration>
+    <property>
+        <name>mapreduce.framework.name</name>
+        <value>yarn</value>
+    </property>
+    <property>
+        <name>yarn.app.mapreduce.am.env</name>
+        <value>HADOOP_MAPRED_HOME=/home/codespace/hadoop</value>
+    </property>
+    <property>
+        <name>mapreduce.map.env</name>
+        <value>HADOOP_MAPRED_HOME=/home/codespace/hadoop</value>
+    </property>
+    <property>
+        <name>mapreduce.reduce.env</name>
+        <value>HADOOP_MAPRED_HOME=/home/codespace/hadoop</value>
+    </property>
+</configuration>
+EOF
+@a9052246006-dot ➜ ~/hadoop/etc/hadoop $ hdfs dfs -rm -r -f /output
+hadoop jar /home/codespace/hadoop/share/hadoop/mapreduce/hadoop-mapreduce-examples-*.jar wordcount /input /output
+hdfs dfs -cat /output/part-r-00000
+2026-12-17 10:13:06,779 INFO client.DefaultNoHARMFailoverProxyProvider: Connecting to ResourceManager at /0.0.0.0:8032
+2026-12-17 10:13:07,510 INFO mapreduce.JobResourceUploader: Disabling Erasure Coding for path: /tmp/hadoop-yarn/staging/codespace/.staging/job_1797500463143_0002
+2026-12-17 10:13:07,948 INFO input.FileInputFormat: Total input files to process : 1
+2026-12-17 10:13:08,428 INFO mapreduce.JobSubmitter: number of splits:1
+2026-12-17 10:13:09,139 INFO mapreduce.JobSubmitter: Submitting tokens for job: job_1797500463143_0002
+2026-12-17 10:13:09,139 INFO mapreduce.JobSubmitter: Executing with tokens: []
+2026-12-17 10:13:09,402 INFO conf.Configuration: resource-types.xml not found
+2026-12-17 10:13:09,402 INFO resource.ResourceUtils: Unable to find 'resource-types.xml'.
+2026-12-17 10:13:09,472 INFO impl.YarnClientImpl: Submitted application application_1797500463143_0002
+2026-12-17 10:13:09,518 INFO mapreduce.Job: The url to track the job: http://localhost:8088/proxy/application_1797500463143_0002/
+2026-12-17 10:13:09,519 INFO mapreduce.Job: Running job: job_1797500463143_0002
+2026-12-17 10:13:18,928 INFO mapreduce.Job: Job job_1797500463143_0002 running in uber mode : false
+2026-12-17 10:13:18,930 INFO mapreduce.Job:  map 0% reduce 0%
+2026-12-17 10:13:25,073 INFO mapreduce.Job:  map 100% reduce 0%
+2026-12-17 10:13:31,174 INFO mapreduce.Job:  map 100% reduce 100%
+2026-12-17 10:13:32,192 INFO mapreduce.Job: Job job_1797500463143_0002 completed successfully
+2026-12-17 10:13:32,294 INFO mapreduce.Job: Counters: 54
+        File System Counters
+                FILE: Number of bytes read=90
+                FILE: Number of bytes written=552851
+                FILE: Number of read operations=0
+                FILE: Number of large read operations=0
+                FILE: Number of write operations=0
+                HDFS: Number of bytes read=147
+                HDFS: Number of bytes written=56
+                HDFS: Number of read operations=8
+                HDFS: Number of large read operations=0
+                HDFS: Number of write operations=2
+                HDFS: Number of bytes read erasure-coded=0
+        Job Counters 
+                Launched map tasks=1
+                Launched reduce tasks=1
+                Data-local map tasks=1
+                Total time spent by all maps in occupied slots (ms)=3750
+                Total time spent by all reduces in occupied slots (ms)=3621
+                Total time spent by all map tasks (ms)=3750
+                Total time spent by all reduce tasks (ms)=3621
+                Total vcore-milliseconds taken by all map tasks=3750
+                Total vcore-milliseconds taken by all reduce tasks=3621
+                Total megabyte-milliseconds taken by all map tasks=3840000
+                Total megabyte-milliseconds taken by all reduce tasks=3707904
+        Map-Reduce Framework
+                Map input records=3
+                Map output records=7
+                Map output bytes=70
+                Map output materialized bytes=90
+                Input split bytes=103
+                Combine input records=7
+                Combine output records=7
+                Reduce input groups=7
+                Reduce shuffle bytes=90
+                Reduce input records=7
+                Reduce output records=7
+                Spilled Records=14
+                Shuffled Maps =1
+                Failed Shuffles=0
+                Merged Map outputs=1
+                GC time elapsed (ms)=99
+                CPU time spent (ms)=1310
+                Physical memory (bytes) snapshot=518471680
+                Virtual memory (bytes) snapshot=5454217216
+                Total committed heap usage (bytes)=398458880
+                Peak Map Physical memory (bytes)=310194176
+                Peak Map Virtual memory (bytes)=2724139008
+                Peak Reduce Physical memory (bytes)=208277504
+                Peak Reduce Virtual memory (bytes)=2730078208
+        Shuffle Errors
+                BAD_ID=0
+                CONNECTION=0
+                IO_ERROR=0
+                WRONG_LENGTH=0
+                WRONG_MAP=0
+                WRONG_REDUCE=0
+        File Input Format Counters 
+                Bytes Read=44
+        File Output Format Counters 
+                Bytes Written=56
+File    1
+Hadoop  1
+Management      1
+big     1
+data    1
+haddop  1
+is      1
+@a9052246006-dot ➜ ~/hadoop/etc/hadoop $ 
